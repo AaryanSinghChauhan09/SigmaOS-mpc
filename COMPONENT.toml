@@ -1,0 +1,26 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-mpc"
+kind = "system_tool"
+version = "0.1.0"
+format = "bash"
+id = "sigmaos-mpc"
+license = "GPL-3.0-or-later"
+description = "MPD client wrapper — transport/volume/playlist/search."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["media"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean"
+next_milestone = ""
