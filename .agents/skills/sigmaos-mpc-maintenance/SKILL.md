@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mpc-maintenance
-description: Maintain SigmaOS-mpc (sigmaos): MPD client wrapper — transport/volume/playlist/search.
+description: "Maintain SigmaOS-mpc (sigmaos): MPD client wrapper — transport/volume/playlist/search."
 ---
 
 # SigmaOS-mpc Maintenance & Parity Skill
