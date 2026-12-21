@@ -3,7 +3,7 @@ name = "sigmaos-mpc"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "MPD client wrapper â transport/volume/playlist/search."
+description = "MPD client wrapper — transport/volume/playlist/search."
 [[bin]]
 name = "sigmaos-mpc"
 path = "src/main.rs"
