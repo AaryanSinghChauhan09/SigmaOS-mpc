@@ -2,8 +2,8 @@
 
 - **Description:** MPD client wrapper — transport/volume/playlist/search.
 - **Kind:** system_tool
-- **Language:** Rust · **Maturity:** Stable
-- **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-mpc`
+- **Language:** shell · **Maturity:** Stable
+- **Implementation:** shell tool(s): `sigmaos-mpc`
 - **Tests:** `tests/` present
 - **Provides:** `media`
 
@@ -29,10 +29,6 @@ bash -n clean
 ## Quick start
 
 ```sh
-(no build recipe — see AGENTS.md)
-```
-
-```sh
 ./sigmaos-mpc --help
 ```
 
@@ -44,7 +40,8 @@ bash -n clean
 ## Build & Test
 
 ```sh
-(no build recipe — see AGENTS.md)
+bash -n sigmaos-mpc
+./sigmaos-mpc
 ```
 
 ## Agent notes
