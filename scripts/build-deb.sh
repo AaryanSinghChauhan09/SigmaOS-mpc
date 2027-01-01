@@ -71,7 +71,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Description: MPD client wrapper — transport/volume/playlist/search
- MPD client wrapper — transport/volume/playlist/search
+ SigmaOS component: MPD client wrapper — transport/volume/playlist/search
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
