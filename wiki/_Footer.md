@@ -1,0 +1,1 @@
+**SigmaOS-mpc** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-mpc) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-mpc/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
