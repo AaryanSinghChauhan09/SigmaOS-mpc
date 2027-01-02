@@ -1,6 +1,7 @@
 ## SigmaOS-mpc
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mpc — Development Plan
 - [mpc_Wiki](mpc_Wiki.md) — SigmaOS-mpc Component Wiki
 
 ## Fleet
